@@ -1,0 +1,382 @@
+<!--Basics-->
+
+   <!DOCTYPE html>
+   <html>
+   <head>
+   <title>Page Title</title>
+   </head>
+   <body>
+
+   <h1>My First Heading</h1>
+   <p>My first paragraph.</p>
+
+   </body>
+   </html> 
+<!--
+The <!DOCTYPE html> declaration defines that this document is an HTML5 document
+
+The <html> element is the root element of an HTML page
+
+The <head> element contains meta information about the HTML page
+
+The <title> element specifies a title for the HTML page
+(which is shown in the browser's title bar or in the page's tab)
+
+The <body> element defines the document's body, and is a container for all the visible contents,
+such as headings, paragraphs, images, hyperlinks, tables, lists, etc.
+
+The <h1> element defines a large heading
+
+The <p> element defines a paragraph
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--More basic tags-->
+
+
+<!--HTML links are defined with the <a> tag:
+ The link's destination is specified in the href attribute.-->
+   <a href="https://www.w3schools.com">This is a link</a> 
+
+
+<!--HTML images are defined with the <img> tag.
+The source file (src), alternative text (alt), width, and height are provided as attributes:-->
+   <img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142"> 
+
+
+<!--The <br> tag defines a line break, and is an empty element without a closing tag:-->
+   <p>This is a <br> paragraph with a line break.</p> 
+
+
+<!--The <hr> Horizontal rule element is used to separate content (or define a change) in an HTML page:-->
+   <p>This is some text.</p>
+   <hr>
+   <h2>This is heading 2</h2>
+
+
+<!--The text inside a <pre> element is displayed in a fixed-width font (usually Courier), 
+and it preserves both spaces and line breaks:-->
+   <pre>
+    My Bonnie lies over the ocean.
+
+    My Bonnie lies over the sea.
+
+    My Bonnie lies over the ocean.
+
+    Oh, bring back my Bonnie to me.
+   </pre> 
+
+
+
+
+
+
+
+
+
+
+<!--Atrributes-->
+
+<!--The <a> tag defines a hyperlink. The href attribute specifies the URL of the page the link goes to:-->
+   <a href="https://www.w3schools.com">Visit W3Schools</a> 
+
+
+<!--The style attribute is used to add styles to an element, such as color, font, size, and more.-->
+   <p style="color:red;">This is a red paragraph.</p> 
+
+
+<!--The <img> tag should also contain the width and height attributes, which specify the width and height of the image (in pixels):-->
+<!--The required alt attribute for the <img> tag specifies an alternate text for an image,
+if the image for some reason cannot be displayed. This can be due to a slow connection, or an error in the src attribute, or if the user uses a screen reader.-->
+   <img src="img_girl.jpg" width="500" height="600" alt="Girl Image"> 
+<!--
+1. Absolute URL - Links to an external image that is hosted on another website. Example: src="https://www.w3schools.com/images/img_girl.jpg".
+
+Notes: External images might be under copyright. If you do not get permission to use it, you may be in violation of copyright laws.
+In addition, you cannot control external images; it can suddenly be removed or changed.
+
+2. Relative URL - Links to an image that is hosted within the website. Here, the URL does not include the domain name.
+If the URL begins without a slash, it will be relative to the current page. Example: src="img_girl.jpg". If the URL begins with a slash, it will be relative to the domain.
+Example: src="/images/img_girl.jpg".-->
+
+
+
+
+
+<!--You should always include the lang attribute inside the <html> tag, to declare the language of the Web page.
+This is meant to assist search engines and browsers.-->
+<!--Country codes can also be added to the language code in the lang attribute. 
+So, the first two characters define the language of the HTML page, and the last two characters define the country.-->
+   <!DOCTYPE html>
+   <html lang="en-US">
+
+   </html>
+
+
+<!--The title attribute defines some extra information about an element.
+The value of the title attribute will be displayed as a tooltip when you mouse over the element:-->
+   <p title="I'm a tooltip">This is a paragraph.</p> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!--Styles-->
+
+
+ <!--Set the background color for a page to powderblue:-->
+   <body style="background-color:powderblue;"></body>
+
+<!--The CSS color property defines the text color for an HTML element:-->
+   <h1 style="color:blue;">This is a heading</h1>
+   <p style="color:red;">This is a paragraph.</p> 
+
+<!--The CSS font-family property defines the font to be used for an HTML element:-->
+   <h1 style="font-family:verdana;">This is a heading</h1>
+
+<!--The CSS font-size property defines the text size for an HTML element:-->
+   <h1 style="font-size:300%;">This is a heading</h1>
+
+<!--The CSS text-align property defines the horizontal text alignment for an HTML element:-->
+   <h1 style="text-align:center;">Centered Heading</h1>
+
+<!--You can set the color of borders:-->
+   <h1 style="border:2px solid Tomato;">Hello World</h1>
+   <h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+   <h1 style="border:2px solid Violet;">Hello World</h1> 
+
+
+<!--Colors types in CSS-->
+<!--In HTML, colors can also be specified using RGB values, HEX values, HSL values, RGBA values, and HSLA values.-->
+   <h1 style="background-color:rgb(255, 99, 71);">...</h1>
+   <h1 style="background-color:#ff6347;">...</h1>
+   <h1 style="background-color:hsl(9, 100%, 64%);">...</h1>
+
+   <h1 style="background-color:rgba(255, 99, 71, 0.5);">...</h1>
+   <h1 style="background-color:hsla(9, 100%, 64%, 0.5);">...</h1> 
+
+
+
+
+
+<!--Using CSS-->
+<!--
+   Inline - by using the style attribute inside HTML elements
+   Internal - by using a <style> element in the <head> section
+   External - by using a <link> element to link to an external CSS file
+-->
+
+
+<!--An inline CSS is used to apply a unique style to a single HTML element.
+An inline CSS uses the style attribute of an HTML element.
+The following example sets the text color of the <h1> element to blue, and the text color of the <p> element to red:-->
+   <h1 style="color:blue;">A Blue Heading</h1>
+
+   <p style="color:red;">A red paragraph.</p> 
+
+
+
+
+
+<!--An internal CSS is used to define a style for a single HTML page.
+An internal CSS is defined in the <head> section of an HTML page, within a <style> element.
+The following example sets the text color of ALL the <h1> elements (on that page) to blue, and the text color of ALL the <p> elements to red.
+In addition, the page will be displayed with a "powderblue" background color: -->
+   <head>
+      <style>
+         body {background-color: powderblue;}
+         h1   {color: blue;}
+         p    {color: red;}
+      </style>
+   </head>
+
+
+
+<!--External CSS-->
+<!--An external style sheet is used to define the style for many HTML pages.
+To use an external style sheet, add a link to it in the <head> section of each HTML page:-->
+   <head>
+      <link rel="stylesheet" href="styles.css">
+   </head>   
+
+<!--The external style sheet can be written in any text editor. The file must not contain any HTML code,
+and must be saved with a .css extension.
+
+Here is what the "styles.css" file looks like:-->
+   body {
+      background-color: powderblue;
+   }
+   h1 {
+      color: blue;
+   }
+   p {
+      color: red;
+   }
+
+
+<!--External style sheets can be referenced with a full URL or with a path relative to the current web page.-->   
+   <link rel="stylesheet" href="https://www.w3schools.com/html/styles.css"> 
+   <link rel="stylesheet" href="/html/styles.css"> 
+   <link rel="stylesheet" href="styles.css"> 
+
+
+
+
+
+<!--CSS Colors, Fonts and Sizes-->
+<!--Here, we will demonstrate some commonly used CSS properties. You will learn more about them later.
+The CSS color property defines the text color to be used.
+The CSS font-family property defines the font to be used.
+The CSS font-size property defines the text size to be used.-->
+   <style>
+   h1 {
+      color: blue;
+      font-family: verdana;
+      font-size: 300%;
+   }
+   p {
+      color: red;
+      font-family: courier;
+      font-size: 160%;
+   }
+   </style>
+
+
+<!--The CSS border property defines a border around an HTML element.
+Tip: You can define a border for nearly all HTML elements.-->
+   p {
+      border: 2px solid powderblue;
+   }  
+
+
+<!--The CSS padding property defines a padding (space) between the text and the border.-->
+   p {
+      border: 2px solid powderblue;
+      padding: 30px;
+   }
+
+<!--The CSS margin property defines a margin (space) outside the border.-->
+   p {
+      border: 2px solid powderblue;
+      margin: 50px;
+   }
+
+
+
+
+<!--Formatting-->
+
+    <b> - Bold text
+    <strong> - Important text
+    <i> - Italic text
+    <em> - Emphasized text
+    <mark> - Marked text
+    <small> - Smaller text
+    <del> - Deleted text
+    <ins> - Inserted text
+    <sub> - Subscript text
+    <sup> - Superscript text
+
+<!--The HTML <strong> element defines text with strong importance. The content inside is typically displayed in bold.-->
+ <strong>This text is important!</strong> 
+
+<!--The <i> tag is often used to indicate a technical term, a phrase from another language, a thought, a ship name, etc.-->
+  <i>This text is italic</i> 
+
+<!--A screen reader will pronounce the words in <em> with an emphasis, using verbal stress.-->
+   <em>This text is emphasized</em> 
+
+<!--The HTML <small> element defines smaller text:-->
+   <small>This is some smaller text.</small>
+
+<!--The HTML <mark> element defines text that should be marked or highlighted:-->
+   <p>Do not forget to buy <mark>milk</mark> today.</p>
+
+<!--The HTML <del> element defines text that has been deleted from a document. Browsers will usually strike a line through deleted text:-->
+   <p>My favorite color is <del>blue</del> red.</p>
+
+<!--The HTML <ins> element defines a text that has been inserted into a document. Browsers will usually underline inserted text:-->
+   <p>My favorite color is <del>blue</del> <ins>red</ins>.</p>
+
+<!--he HTML <sub> element defines subscript text. Subscript text appears half a character below the normal line,
+and is sometimes rendered in a smaller font. Subscript text can be used for chemical formulas, like H2O:-->
+   <p>This is <sub>subscripted</sub> text.</p>
+
+<!--The HTML <sup> element defines superscript text. Superscript text appears half a character above the normal line, 
+and is sometimes rendered in a smaller font. Superscript text can be used for footnotes, like WWW[1]:-->
+   <p>This is <sup>superscripted</sup> text.</p>
+
+
+
+
+
+
+
+
+
+
+
+<!--Quotations-->
+
+
+<!--The HTML <blockquote> element defines a section that is quoted from another source.
+Browsers usually indent <blockquote> elements.-->
+   <p>Here is a quote from WWF's website:</p>
+   <blockquote cite="http://www.worldwildlife.org/who/index.html">
+   </blockquote>
+
+
+<!--The HTML <q> tag defines a short quotation.
+Browsers normally insert quotation marks around the quotation.-->
+   <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p> 
+
+
+<!--The HTML <abbr> tag defines an abbreviation or an acronym, like "HTML", "CSS", "Mr.", "Dr.", "ASAP", "ATM".
+Marking abbreviations can give useful information to browsers, translation systems and search-engines.
+Tip: Use the global title attribute to show the description for the abbreviation/acronym when you mouse over the element. -->
+   <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+
+
+<!--The HTML <address> tag defines the contact information for the author/owner of a document or an article.
+The text in the <address> element usually renders in italic, and browsers will always add a line break before and after the <address> element.-->
+   <address>
+   Written by John Doe.<br>
+   Visit us at:<br>
+   Example.com<br>
+   Box 564, Disneyland<br>
+   USA
+   </address> 
+
+
+<!--he HTML <cite> tag defines the title of a creative work (e.g. a book, a poem, a song, a movie, a painting, a sculpture, etc.).
+A person's name is not the title of a work.
+The text in the <cite> element usually renders in italic.-->
+   <p><cite>The Scream</cite> by Edvard Munch. Painted in 1893.</p> 
+
+
+<!--BDO stands for Bi-Directional Override.
+The HTML <bdo> tag is used to override the current text direction:-->
+   <bdo dir="rtl">This text will be written from right to left</bdo>
+
+
+
