@@ -17,7 +17,7 @@ The <!DOCTYPE html> declaration defines that this document is an HTML5 document
 
 The <html> element is the root element of an HTML page
 
-The <head> element contains meta information about the HTML page
+The <head> element contains meta information about the HTML page and no content that will be displayed
 
 The <title> element specifies a title for the HTML page
 (which is shown in the browser's title bar or in the page's tab)
@@ -31,7 +31,14 @@ The <p> element defines a paragraph
 -->
 
 
+<!--This element sets the character set your document should use to UTF-8,
+which includes most characters from the vast majority of written languages.-->
+   <meta charset="utf-8">
 
+
+<!--This viewport element ensures the page renders at the width of the browser viewport, 
+preventing mobile browsers from rendering pages wider than the viewport and then shrinking them down.-->
+   <meta name="viewport" content="width=device-width">
 
 
 
@@ -79,9 +86,13 @@ and it preserves both spaces and line breaks:-->
    </pre> 
 
 
-
-
-
+<!--You can create ordered and unordered lists in html using the UL or OL tag-->
+   <ol>
+      <li>I</li>
+      <li>Know</li>
+      <li>My</li>
+      <li>Lists</li>
+   </ol>
 
 
 
@@ -129,12 +140,24 @@ So, the first two characters define the language of the HTML page, and the last 
 The value of the title attribute will be displayed as a tooltip when you mouse over the element:-->
    <p title="I'm a tooltip">This is a paragraph.</p> 
 
+<!--When working with a lot of tags instead of changing them manually with the style attribute
+you can use the ID attribute to recall it using #(ID NAME)-->
+<!--Used for a single element-->
+   <p id="id-text">This is some text</p>
+
+   #id-text{
+      width:60%
+   }
 
 
+<!--When working with a lot of tags instead of changing them by tag with the style attribute
+you can use the class attribute to recall it using .(class NAME)-->
+<!--Used for multiple elements-->
+   <p class="class-text">This is some text</p>
 
-
-
-
+   .class-text{
+      width:60%
+   }
 
 
 
@@ -157,6 +180,15 @@ The value of the title attribute will be displayed as a tooltip when you mouse o
 <!--The CSS font-size property defines the text size for an HTML element:-->
    <h1 style="font-size:300%;">This is a heading</h1>
 
+<!--The CSS font weight defines the thickness of the letters-->
+   <h1 style="font-weight: 100;">This is a heading</h1>
+
+<!--The CSS line height defines the spacing between the lines vertically-->   
+   <h1 style="line-height: 50%;">This is a heading</h1>
+
+<!--The CSS text transform defines the text font to either be: Uppercase, Lowercase or to Capitalize-->
+   <h1 style="text-transform: capitalize;">This is a heading</h1>
+
 <!--The CSS text-align property defines the horizontal text alignment for an HTML element:-->
    <h1 style="text-align:center;">Centered Heading</h1>
 
@@ -175,6 +207,20 @@ The value of the title attribute will be displayed as a tooltip when you mouse o
    <h1 style="background-color:rgba(255, 99, 71, 0.5);">...</h1>
    <h1 style="background-color:hsla(9, 100%, 64%, 0.5);">...</h1> 
 
+
+<!--Background In CSS-->
+<!--In CSS you can use background images and manipulate them in certain ways-->
+   body{
+      background-image:url(link to image);
+   }
+
+<!--You can also change the background to repeat itself to fill the page, set its position and if it stays attached while scrolling-->
+   body{
+      background-image:url(link to image);
+      background-repeat:no-repeat;
+      background-position:left;
+      background-attachment:fixed;
+   }
 
 
 
@@ -261,6 +307,24 @@ The CSS font-size property defines the text size to be used.-->
    }
    </style>
 
+<!--find the output from Google Fonts that you previously saved. If you've not already chosen a font, follow the link and do it now.
+Add the <link> elements inside your index.html's <head>, just before the closing </head> tag. They should look something like this-->
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+
+   html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: PLACEHOLDER;
+}
+
+
+
+
 
 <!--The CSS border property defines a border around an HTML element.
 Tip: You can define a border for nearly all HTML elements.-->
@@ -280,6 +344,13 @@ Tip: You can define a border for nearly all HTML elements.-->
       border: 2px solid powderblue;
       margin: 50px;
    }
+
+<!--The CSS border radius defines a radius around the image which will be cut and make it round-->
+   p{
+      border-radius:50px;
+   }
+
+
 
 
 
